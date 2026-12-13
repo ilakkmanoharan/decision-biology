@@ -1,0 +1,21 @@
+[
+  {
+    "title": "ASRA for Decision Biology",
+    "article": "https://sci-layer.vercel.app/articles/asra-for-decision-biology",
+    "pdfs": [
+      {
+        "label": "Published PDF v1",
+        "href": "/documents/papers/asra-for-decision-biology/asra_for_decision_biology_v1.pdf"
+      },
+      {
+        "label": "Published PDF v2",
+        "href": "/documents/papers/asra-for-decision-biology/asra_for_decision_biology_v2.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Decision Biology Bridge: ASRA Phase 8 — From Grid Worlds to Perturbation–Response Reasoning",
+    "article": "https://sci-layer.vercel.app/articles/decision-biology-bridge-asra-phase-8",
+    "pdfs": []
+  }
+]

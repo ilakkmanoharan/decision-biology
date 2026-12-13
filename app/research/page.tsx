@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { SubpageLayout } from "@/components/subpage-layout";
 import { researchPillars, site } from "@/lib/site";
+import publications from "./publications.json";
 
 export const metadata: Metadata = {
   title: "Research & publications",
@@ -44,6 +45,29 @@ export default function ResearchPage() {
             </div>
           ))}
         </div>
+
+        <section id="publications" aria-labelledby="publications-heading" className="mt-16 scroll-mt-28">
+          <h2 id="publications-heading" className="text-2xl font-semibold text-white">Publications</h2>
+          <p className="mt-3 text-sm leading-relaxed text-zinc-400">
+            Ilakkuvaselvi Manoharan · Independent Researcher, Naperville, Illinois, USA ·{" "}
+            <a href="https://orcid.org/0009-0008-8073-5416" className="font-medium text-emerald-300 underline">
+              ORCID 0009-0008-8073-5416
+            </a>
+          </p>
+          <ul className="mt-6 grid gap-6 md:grid-cols-2">
+            {publications.map((paper) => (
+              <li key={paper.article} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                <h3 className="text-lg font-semibold text-white">{paper.title}</h3>
+                <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-emerald-300">
+                  <a className="underline hover:text-emerald-200" href={paper.article}>Read on SciLayer</a>
+                  {paper.pdfs.map((pdf) => (
+                    <a key={pdf.href} className="underline hover:text-emerald-200" href={pdf.href}>{pdf.label}</a>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
       </article>
     </SubpageLayout>
   );
